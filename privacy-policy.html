@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>개인정보처리방침 – Book Receipt: Reading Log</title>
+  <link rel="stylesheet" as="style" crossorigin href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --bg: #ffffff;
+      --text: #111111;
+      --text-sub: #444444;
+      --text-muted: #999999;
+      --border: #e8e8e8;
+    }
+
+    body {
+      background: var(--bg);
+      color: var(--text);
+      font-family: 'Pretendard', -apple-system, BlinkMacSystemFont, sans-serif;
+      font-size: 15px;
+      line-height: 1.8;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .wrap {
+      max-width: 660px;
+      margin: 0 auto;
+      padding: 72px 40px 120px;
+    }
+
+    header { margin-bottom: 56px; }
+
+    .app-label {
+      font-size: 12px;
+      font-weight: 400;
+      color: var(--text-muted);
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      margin-bottom: 16px;
+    }
+
+    h1 {
+      font-size: 24px;
+      font-weight: 600;
+      letter-spacing: -0.02em;
+      line-height: 1.4;
+      margin-bottom: 24px;
+    }
+
+    .lang-tabs {
+      display: flex;
+      border: 1px solid var(--border);
+      width: fit-content;
+    }
+
+    .lang-btn {
+      padding: 7px 18px;
+      border: none;
+      border-right: 1px solid var(--border);
+      background: transparent;
+      font-family: 'Pretendard', sans-serif;
+      font-size: 13px;
+      font-weight: 400;
+      color: var(--text-muted);
+      cursor: pointer;
+      transition: background 0.12s, color 0.12s;
+    }
+
+    .lang-btn:last-child { border-right: none; }
+
+    .lang-btn.active {
+      background: var(--text);
+      color: #fff;
+    }
+
+    .intro {
+      font-size: 14px;
+      color: var(--text-sub);
+      padding-bottom: 36px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .section {
+      padding: 28px 0;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .section-title {
+      font-size: 14px;
+      font-weight: 600;
+      letter-spacing: -0.01em;
+      margin-bottom: 10px;
+      display: flex;
+      gap: 10px;
+      align-items: baseline;
+    }
+
+    .section-title .n {
+      font-size: 11px;
+      font-weight: 400;
+      color: var(--text-muted);
+      min-width: 18px;
+    }
+
+    .section p {
+      font-size: 14px;
+      color: var(--text-sub);
+      margin-bottom: 6px;
+    }
+
+    .section p:last-child { margin-bottom: 0; }
+
+    ul.clean {
+      list-style: none;
+      padding: 0;
+      margin-top: 6px;
+    }
+
+    ul.clean li {
+      font-size: 14px;
+      color: var(--text-sub);
+      padding-left: 14px;
+      position: relative;
+      line-height: 1.8;
+    }
+
+    ul.clean li::before {
+      content: '·';
+      position: absolute;
+      left: 0;
+      color: var(--text-muted);
+    }
+
+    .contact {
+      padding: 28px 0;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .contact p { font-size: 14px; color: var(--text-sub); }
+    .contact a { color: var(--text); text-decoration: underline; text-underline-offset: 3px; }
+
+    footer {
+      margin-top: 56px;
+      font-size: 12px;
+      color: var(--text-muted);
+    }
+
+    .lang-en { display: none; }
+
+    @media (max-width: 520px) {
+      .wrap { padding: 48px 20px 80px; }
+    }
+  </style>
+</head>
+<body>
+<div class="wrap">
+
+  <header>
+    <div class="app-label">Book Receipt: Reading Log · euuey</div>
+    <h1>개인정보처리방침<br>Privacy Policy</h1>
+    <div class="lang-tabs">
+      <button class="lang-btn active" onclick="setLang('ko', this)">한국어</button>
+      <button class="lang-btn" onclick="setLang('en', this)">English</button>
+    </div>
+  </header>
+
+  <!-- ======= 한국어 ======= -->
+  <div class="lang-ko">
+
+    <p class="intro">본 개인정보처리방침은 euuey가 제공하는 Book Receipt: Reading Log(이하 "앱")에 적용됩니다.<br>euuey는 사용자의 개인정보를 중요하게 생각하며, 관련 개인정보 보호 법령을 준수합니다.</p>
+
+    <div class="section">
+      <div class="section-title"><span class="n">01</span> 수집하는 개인정보 항목</div>
+      <p>본 앱은 회원가입 기능을 제공하지 않으며, 이름, 이메일 주소, 전화번호 등 사용자를 직접 식별할 수 있는 개인정보를 직접 수집하지 않습니다.</p>
+    </div>
+
+    <div class="section">
+      <div class="section-title"><span class="n">02</span> 개인정보 수집 및 저장 방식</div>
+      <p>사용자는 앱 내에서 독서 기록, 메모, 감상, 별점 등의 정보를 직접 입력할 수 있습니다.</p>
+      <p>이 데이터는 사용자의 기기 내에만 저장되며, euuey의 외부 서버로 전송되거나 별도로 수집되지 않습니다.</p>
+    </div>
+
+    <div class="section">
+      <div class="section-title"><span class="n">03</span> 광고 및 제3자 서비스</div>
+      <p>본 앱은 광고 제공을 위해 Google AdMob과 같은 제3자 광고 서비스를 사용할 수 있습니다.</p>
+      <p>이 과정에서 광고 제공 및 성과 측정을 위해 광고 ID 등 일부 정보가 자동으로 처리될 수 있습니다.</p>
+      <p>해당 정보 처리는 각 제3자 서비스 제공자의 정책에 따르며, Google의 개인정보처리방침이 적용될 수 있습니다.</p>
+    </div>
+
+    <div class="section">
+      <div class="section-title"><span class="n">04</span> 개인정보 이용 목적</div>
+      <p>본 앱은 사용자가 입력한 로컬 데이터를 다음 목적에 한하여 활용합니다.</p>
+      <ul class="clean">
+        <li>독서 기록 저장 및 표시</li>
+        <li>독서 메모 및 감상 기록 기능 제공</li>
+        <li>앱 기능 유지 및 사용자 경험 개선</li>
+      </ul>
+    </div>
+
+    <div class="section">
+      <div class="section-title"><span class="n">05</span> 개인정보의 보관 및 파기</div>
+      <p>본 앱은 개인정보를 외부 서버에 저장하지 않습니다.</p>
+      <p>사용자가 앱을 삭제하는 경우, 기기에 저장된 로컬 데이터도 함께 삭제될 수 있습니다.</p>
+    </div>
+
+    <div class="section">
+      <div class="section-title"><span class="n">06</span> 제3자 제공</div>
+      <p>euuey는 사용자의 개인정보를 직접적으로 제3자에게 판매하거나 제공하지 않습니다.</p>
+      <p>다만 광고 서비스 제공 과정에서 필요한 범위 내에서 제3자 서비스가 일부 정보를 처리할 수 있습니다.</p>
+    </div>
+
+    <div class="section">
+      <div class="section-title"><span class="n">07</span> 아동의 개인정보 보호</div>
+      <p>본 앱은 만 13세 미만 아동을 대상으로 개인정보를 의도적으로 수집하지 않습니다.</p>
+      <p>만약 아동의 개인정보가 수집되었다고 판단되는 경우, 아래 문의처로 연락해 주시기 바랍니다.</p>
+    </div>
+
+    <div class="section">
+      <div class="section-title"><span class="n">08</span> 개인정보처리방침 변경</div>
+      <p>본 개인정보처리방침은 법령, 서비스 내용 또는 정책 변경에 따라 수정될 수 있습니다.</p>
+      <p>중요한 변경이 있는 경우 앱 또는 스토어 페이지를 통해 안내할 수 있습니다.</p>
+    </div>
+
+    <div class="contact">
+      <div class="section-title"><span class="n">09</span> 문의처</div>
+      <p>개인정보와 관련한 문의는 아래 이메일로 연락해 주세요.</p>
+      <p style="margin-top:8px;">개발자: euuey</p>
+      <p>이메일: <a href="mailto:euuey00700@gmail.com">euuey00700@gmail.com</a></p>
+    </div>
+
+  </div>
+
+  <!-- ======= English ======= -->
+  <div class="lang-en">
+
+    <p class="intro">This Privacy Policy applies to Book Receipt: Reading Log (the "App") provided by euuey.<br>euuey values users' privacy and complies with applicable privacy and data protection laws.</p>
+
+    <div class="section">
+      <div class="section-title"><span class="n">01</span> Information We Collect</div>
+      <p>The App does not provide account registration and does not directly collect personally identifiable information such as name, email address, or phone number.</p>
+    </div>
+
+    <div class="section">
+      <div class="section-title"><span class="n">02</span> How Information Is Stored</div>
+      <p>Users may enter reading records, notes, reviews, and ratings within the App.</p>
+      <p>Such data is stored only on the user's device and is not transmitted to or stored on euuey's external servers.</p>
+    </div>
+
+    <div class="section">
+      <div class="section-title"><span class="n">03</span> Advertising and Third-Party Services</div>
+      <p>The App may use third-party advertising services such as Google AdMob.</p>
+      <p>These services may automatically process certain information, such as advertising identifiers, for ad delivery and performance measurement.</p>
+      <p>Any such processing is handled in accordance with the respective third-party provider's policies, including Google's Privacy Policy where applicable.</p>
+    </div>
+
+    <div class="section">
+      <div class="section-title"><span class="n">04</span> Purpose of Use</div>
+      <p>Locally stored data is used only for the following purposes:</p>
+      <ul class="clean">
+        <li>Saving and displaying reading logs</li>
+        <li>Providing note, review, and rating features</li>
+        <li>Maintaining app functionality and improving user experience</li>
+      </ul>
+    </div>
+
+    <div class="section">
+      <div class="section-title"><span class="n">05</span> Data Retention and Deletion</div>
+      <p>The App does not store personal data on external servers.</p>
+      <p>If the user deletes the App, locally stored data on the device may also be deleted.</p>
+    </div>
+
+    <div class="section">
+      <div class="section-title"><span class="n">06</span> Third-Party Sharing</div>
+      <p>euuey does not directly sell or provide users' personal information to third parties.</p>
+      <p>However, third-party services may process limited information as necessary to provide advertising services.</p>
+    </div>
+
+    <div class="section">
+      <div class="section-title"><span class="n">07</span> Children's Privacy</div>
+      <p>The App does not knowingly collect personal information from children under the age of 13.</p>
+      <p>If you believe that a child has provided personal information, please contact us using the email below.</p>
+    </div>
+
+    <div class="section">
+      <div class="section-title"><span class="n">08</span> Changes to This Policy</div>
+      <p>This Privacy Policy may be updated due to changes in laws, services, or internal policies.</p>
+      <p>If significant changes are made, notice may be provided through the App or the store listing.</p>
+    </div>
+
+    <div class="contact">
+      <div class="section-title"><span class="n">09</span> Contact</div>
+      <p>If you have any questions regarding this Privacy Policy, please contact:</p>
+      <p style="margin-top:8px;">Developer: euuey</p>
+      <p>Email: <a href="mailto:euuey00700@gmail.com">euuey00700@gmail.com</a></p>
+    </div>
+
+  </div>
+
+  <footer>© euuey · Book Receipt: Reading Log · Privacy Policy</footer>
+
+</div>
+
+<script>
+  function setLang(lang, btn) {
+    document.querySelector('.lang-ko').style.display = lang === 'ko' ? 'block' : 'none';
+    document.querySelector('.lang-en').style.display = lang === 'en' ? 'block' : 'none';
+    document.querySelectorAll('.lang-btn').forEach(b => b.classList.remove('active'));
+    btn.classList.add('active');
+  }
+</script>
+</body>
+</html>
